@@ -1,225 +1,272 @@
 // ==========================================================================
-// Edit YOUR real info here. Everything on the site is pulled from this file.
-// Replace placeholder links (GitHub, LinkedIn, email, resume) with your own.
+// Portfolio Data — Everything on the site is loaded from this file.
 // ==========================================================================
 
 export const profile = {
   name: 'Santhosh B',
-  role: 'Cloud Engineer | AWS | Kubernetes | Terraform | DevOps',
+  role: 'Cloud / DevOps Engineer | AWS | Kubernetes | Terraform | ArgoCD',
   tagline:
-    "I design, automate, and operate production cloud infrastructure on AWS — running EKS clusters, Terraform-managed environments, and Jenkins CI/CD pipelines for fintech platforms.",
+    "I design, automate, and operate production cloud infrastructure on AWS — running EKS clusters with Karpenter Spot nodes, Terraform-managed environments, Jenkins/ArgoCD GitOps pipelines, and full-stack Grafana observability.",
   location: 'Coimbatore, Tamil Nadu, India',
-  email: 'b.santhosh2682002@gmail.com', // TODO: replace with your real email
-  github: 'https://github.com/santhosh-Boopathi', // TODO
+  email: 'b.santhosh2682002@gmail.com',
+  github: 'https://github.com/santhosh-Boopathi',
   linkedin: 'https://www.linkedin.com/in/santhosh-boopathi/',
-  resumeUrl: '/resume.pdf', // TODO: drop your resume PDF into /public/resume.pdf
+  resumeUrl: '/resume.pdf',
 }
 
 export const heroStats = [
   { label: 'AWS Accounts Managed', value: 6, suffix: '+' },
-  { label: 'EKS / ECS Services in Production', value: 10, suffix: '+' },
-  { label: 'Jenkins Pipelines Built', value: 15, suffix: '+' },
+  { label: 'EKS / ECS Services in Production', value: 15, suffix: '+' },
+  { label: 'CI/CD & GitOps Pipelines', value: 20, suffix: '+' },
   { label: 'Infra Managed as Code', value: 100, suffix: '%' },
 ]
 
 export const about = {
   summary:
-    "Cloud Engineer at Shellkode, working primarily on AWS infrastructure for GrayQuest Finance, alongside Finneva and SBFC. My day-to-day spans EKS and ECS deployments, Terraform-managed infrastructure, and Jenkins CI/CD pipelines across multiple AWS accounts in ap-south-1.",
-  experienced: ['AWS', 'Kubernetes (EKS)', 'Terraform', 'Jenkins', 'Helm', 'Docker', 'Linux', 'External Secrets Operator'],
-  strong: ['IAM & IRSA', 'VPC & Networking', 'Observability (Prometheus/Grafana/CloudWatch)', 'Container Orchestration', 'CI/CD Security'],
+    "Cloud / DevOps Engineer at Shellkode, managing multi-account AWS infrastructure across non-production, UAT, pre-production, and production environments. My day-to-day spans EC2/ECS-to-EKS migrations, Karpenter Spot optimization, Terraform IaC, Jenkins CI + ArgoCD GitOps CD, and observability with Prometheus, Grafana, Loki, Mimir, Tempo, and Alloy.",
+  experienced: [
+    'AWS',
+    'Kubernetes (EKS)',
+    'Terraform',
+    'ArgoCD',
+    'Jenkins',
+    'Helm',
+    'Docker',
+    'Linux',
+    'Git & GitHub',
+  ],
+  strong: [
+    'Karpenter Spot & Right-Sizing',
+    'IAM & IRSA',
+    'VPC, ALB & CloudFront (OAC)',
+    'Observability (Prometheus / Grafana / Loki / Mimir / Tempo / Alloy)',
+    'CI/CD & GitOps Security',
+  ],
   timeline: [
-    { year: 'Education', title: 'BE — Electronics & Communication Engineering', place: 'Bannari Amman Institute of Technology' },
-    { year: 'Current', title: 'Cloud Engineer', place: 'Shellkode — supporting GrayQuest Finance, Finneva, SBFC' },
-    { year: 'Focus', title: 'EKS Platform Reliability & CI/CD', place: 'Production Jenkins-on-EKS, RBAC/JCasC, ECS→EKS migrations' }
+    {
+      year: 'Education',
+      title: 'B.E. — Electronics & Communication Engineering',
+      place: 'Bannari Amman Institute of Technology (2024)',
+    },
+    {
+      year: 'Current',
+      title: 'Cloud / DevOps Engineer',
+      place: 'Shellkode — Multi-account AWS, EKS, Terraform & GitOps',
+    },
+    {
+      year: 'Focus',
+      title: 'EKS Platform, GitOps & FinOps',
+      place: 'EC2/ECS→EKS migrations, ArgoCD, Karpenter Spot & LGTM observability',
+    },
   ],
 }
 
-// Skill groups with proficiency used for animated bars.
-// Levels are self-assessed and intentionally conservative — edit freely.
 export const skillGroups = [
   {
     category: 'Cloud — AWS',
     skills: [
       { name: 'Amazon EKS', level: 90 },
       { name: 'EC2 / VPC / IAM', level: 88 },
-      { name: 'ALB / Route 53 / ACM', level: 85 },
-      { name: 'Secrets Manager / KMS / ECS', level: 80 },
+      { name: 'ALB / Route 53 / ACM / CloudFront (OAC)', level: 86 },
+      { name: 'S3 / SQS / Secrets Manager / CloudTrail', level: 84 },
     ],
   },
   {
     category: 'Containers & Orchestration',
     skills: [
       { name: 'Kubernetes (Deployments, HPA, Ingress)', level: 88 },
-      { name: 'Helm', level: 85 },
-      { name: 'Docker', level: 82 },
-      { name: 'Karpenter / Node Groups', level: 75 },
+      { name: 'Helm & External Secrets Operator', level: 86 },
+      { name: 'Docker & Kaniko', level: 85 },
+      { name: 'Karpenter (Spot) / VPA / Goldilocks', level: 82 },
     ],
   },
   {
     category: 'Infrastructure as Code',
     skills: [
-      { name: 'Terraform', level: 85 },
+      { name: 'Terraform (Multi-Account Modules & Imports)', level: 86 },
       { name: 'CloudFormation (basics)', level: 40 },
     ],
   },
   {
-    category: 'CI/CD',
+    category: 'CI/CD & GitOps',
     skills: [
-      { name: 'Jenkins (JCasC, RBAC, pipelines)', level: 88 },
-      { name: 'GitHub Actions', level: 55 },
-      { name: 'Kaniko / ECR', level: 80 },
+      { name: 'ArgoCD (GitOps & ApplicationSets)', level: 84 },
+      { name: 'Jenkins (JCasC, RBAC, K8s Agents)', level: 88 },
+      { name: 'Git / GitHub & Crane (ECR Promotion)', level: 85 },
     ],
   },
   {
     category: 'Monitoring & Observability',
     skills: [
-      { name: 'Prometheus', level: 70 },
-      { name: 'Grafana / Grafana Alloy', level: 72 },
-      { name: 'CloudWatch', level: 80 },
+      { name: 'Prometheus & Mimir', level: 80 },
+      { name: 'Grafana & Grafana Alloy', level: 82 },
+      { name: 'Loki & Tempo', level: 78 },
+      { name: 'AWS CloudWatch & Datadog APM', level: 82 },
     ],
   },
   {
-    category: 'Linux & Scripting',
+    category: 'Linux & Networking',
     skills: [
-      { name: 'Linux Administration (Ubuntu/Amazon Linux)', level: 85 },
-      { name: 'Bash Scripting', level: 80 },
-      { name: 'Python (automation basics)', level: 55 },
+      { name: 'Linux Administration (Ubuntu / Amazon Linux)', level: 86 },
+      { name: 'Bash & PowerShell Scripting', level: 80 },
+      { name: 'DNS / SSL-TLS / CORS / VPN', level: 82 },
     ],
   },
   {
     category: 'Security',
     skills: [
-      { name: 'IAM / IRSA / OIDC', level: 85 },
-      { name: 'External Secrets Operator', level: 80 },
-      { name: 'WAF', level: 60 },
+      { name: 'IAM / IRSA / OIDC', level: 86 },
+      { name: 'External Secrets Operator (v1)', level: 84 },
+      { name: 'WAF / GuardDuty / Trivy / Semgrep', level: 72 },
     ],
   },
 ]
 
-// Real, discussed projects only. Status is explicit — nothing fictional.
 export const projects = [
   {
     id: 'ecs-eks-migration',
-    title: 'ECS → EKS Migration (GrayQuest)',
-    status: 'In Progress',
+    title: 'EC2 & ECS → Amazon EKS Migration',
+    status: 'Completed / Ongoing',
     description:
-      'Migrating multiple GrayQuest microservices (eduloan_backend, admissions_consumer, webhooks_service, credit-backend, and more) from Amazon ECS to EKS, standardizing deployments with Helm and Jenkins.',
+      'Migrated containerized microservices and VM-based workloads from Amazon ECS and EC2 across multi-account AWS environments into standardized Amazon EKS clusters.',
     problem:
-      'Services ran on ECS with inconsistent deployment workflows, environment-specific config drift, and no centralized secret management pattern.',
+      'Workloads ran on ECS and EC2 with inconsistent deployment workflows, environment config drift, and fragmented secret management.',
     solution:
-      'Built Helm charts per service, standardized ExternalSecret sync stages, and wrote Jenkins pipelines using Kubernetes pod agents and Kaniko for ARM64 image builds.',
-    services: ['Amazon EKS', 'Amazon ECS', 'ECR', 'ALB', 'IAM', 'External Secrets', 'Route 53'],
+      'Standardized namespaces across non-prod, UAT, pre-prod, and prod, built reusable Helm charts, integrated External Secrets Operator with AWS Secrets Manager, and configured ALB Ingress.',
+    services: ['Amazon EKS', 'Amazon ECS', 'EC2', 'ECR', 'ALB', 'IAM / IRSA', 'External Secrets', 'Route 53'],
     challenges: [
-      'Preserving vendor-whitelisted egress IPs during migration (credit-backend) via cross-account EIP transfer + dedicated NAT Gateway',
-      'CrashLoopBackOff and health-check timing differences between ECS and EKS',
-      'ExternalSecret synchronization failures',
+      'Preserving vendor-whitelisted egress IPs via cross-account EIP transfer and dedicated NAT Gateways',
+      'Resolving CrashLoopBackOff, liveness probe timeouts, and health-check differences',
+      'Zero-duplicate cutover of scheduled background cron workers from EC2 VMs to EKS',
     ],
-    outcome: 'Standardized, Kubernetes-native deployment pattern replacing ad-hoc ECS task definitions, with centralized secrets and repeatable Jenkins pipelines.',
-    stack: ['Terraform', 'Helm', 'Jenkins', 'Kaniko', 'AWS'],
-    architecture: ['Developer', 'GitHub', 'Jenkins', 'Amazon ECR', 'Amazon EKS', 'AWS ALB', 'Users'],
+    outcome: 'Unified, Kubernetes-native deployment model across all environments with centralized secrets and high availability.',
+    stack: ['Terraform', 'Helm', 'Kubernetes', 'AWS'],
+    architecture: ['Developer', 'GitHub', 'Jenkins CI', 'Amazon ECR', 'ArgoCD / Helm', 'Amazon EKS', 'AWS ALB'],
+  },
+  {
+    id: 'argocd-gitops',
+    title: 'Jenkins CD → ArgoCD GitOps & Cross-Account ECR Promotion',
+    status: 'In Progress / Live in Non-Prod',
+    description:
+      'Modernized CI/CD by keeping Jenkins for CI (build, test, security scans) and transitioning CD from Jenkins to ArgoCD GitOps with digest-preserving cross-account image promotion.',
+    problem:
+      'Coupled Jenkins CI/CD jobs led to configuration drift across environments and lacked declarative GitOps visibility.',
+    solution:
+      'Separated CI and CD: Jenkins builds and scans images into Non-Prod ECR; ArgoCD ApplicationSets sync Helm releases across non-prod, while Prod CD uses crane to promote verified digests to Prod ECR.',
+    services: ['Amazon EKS', 'Amazon ECR', 'IAM / IRSA'],
+    challenges: [
+      'Enforcing build-once artifact promotion across separate Non-Prod and Prod AWS accounts',
+      'Adding SAST/SCA/container scanning (Semgrep, Gitleaks, govulncheck, Trivy) into CI',
+      'Migrating stored Helm release manifests from ExternalSecret v1beta1 to v1 via helm-mapkubeapis',
+    ],
+    outcome: 'Auditable GitOps deployments in non-prod and digest-verified cross-account promotion for production.',
+    stack: ['ArgoCD', 'Jenkins', 'Helm', 'Kaniko', 'Crane'],
+    architecture: ['GitHub', 'Jenkins CI + Scans', 'Non-Prod ECR', 'Crane Copy', 'Prod ECR', 'ArgoCD / Helm', 'EKS'],
+  },
+  {
+    id: 'karpenter-spot-rightsizing',
+    title: 'Karpenter Spot Migration & Prod Right-Sizing',
+    status: 'Completed / Ongoing',
+    description:
+      'Migrated non-production and production EKS workloads onto AWS Spot instances using Karpenter and right-sized pod CPU/memory using Grafana and Mimir metrics.',
+    problem:
+      'On-Demand node groups and oversized pod requests drove high EKS compute costs.',
+    solution:
+      'Configured dedicated Karpenter NodePools and EC2NodeClasses for Spot capacity, tuned pod disruption budgets (PDBs) and anti-affinity rules, and adjusted CPU/memory requests using Grafana/Mimir/VPA/Goldilocks data.',
+    services: ['Amazon EKS', 'EC2 Spot', 'Karpenter', 'VPA'],
+    challenges: [
+      'Handling Spot interruption notices gracefully with PodDisruptionBudgets and preStop hooks',
+      'Balancing required vs preferred podAntiAffinity so autoscaling is not blocked on Spot nodes',
+      'Eliminating OOMKills while reclaiming over-provisioned memory and CPU',
+    ],
+    outcome: 'Significant EKS compute cost savings while maintaining production stability and fast autoscaling.',
+    stack: ['Karpenter', 'Kubernetes', 'Grafana', 'Mimir', 'Prometheus'],
+    architecture: ['Karpenter NodePool', 'EC2 Spot Nodes', 'EKS Pods + PDB', 'Prometheus / Alloy', 'Mimir', 'Grafana'],
+  },
+  {
+    id: 'cloudfront-oac-hardening',
+    title: 'CloudFront + OAC Private S3 Security Hardening',
+    status: 'Completed',
+    description:
+      'Secured public S3 media buckets in UAT and Production behind Amazon CloudFront with Origin Access Control (OAC), ACM certificates, and Route 53 DNS.',
+    problem:
+      'Public S3 bucket policies triggered Critical/High security posture and GuardDuty findings and blocked account-level Block Public Access.',
+    solution:
+      'Provisioned CloudFront distributions with OAC, us-east-1 ACM certificates, and Route 53 records; coordinated zero-downtime application cutover before locking down S3 policies and enabling Block Public Access.',
+    services: ['Amazon CloudFront', 'Amazon S3', 'AWS ACM', 'Route 53', 'GuardDuty'],
+    challenges: [
+      'Sequencing CloudFront + app URL migration ahead of S3 ACL/BPA enforcement to avoid upload failures',
+      'Managing public vs private Route 53 zones and cross-account DNS records',
+    ],
+    outcome: 'Eliminated public S3 exposure and resolved Critical/High S3 posture findings.',
+    stack: ['CloudFront', 'S3 OAC', 'ACM', 'Route 53', 'Terraform'],
+    architecture: ['Users', 'Route 53', 'CloudFront (ACM)', 'Origin Access Control', 'Private S3 Bucket'],
+  },
+  {
+    id: 'lgtm-observability',
+    title: 'Grafana LGTM Stack & Production Incident Triage',
+    status: 'Completed / Ongoing',
+    description:
+      'Operated full-stack observability using Grafana Alloy, Prometheus, Mimir, Loki, and Tempo alongside CloudWatch and Datadog APM.',
+    problem:
+      'Missing pod log labels and duplicate kubelet scrape targets caused noisy false-positive alerts and made cross-service latency debugging difficult.',
+    solution:
+      'Reconfigured Grafana Alloy as a DaemonSet for proper Loki service_name labeling, identified orphaned scrape services causing doubled metrics, and used Tempo/APM traces + RDS Performance Insights for root-cause analysis.',
+    services: ['Amazon EKS', 'RDS / Aurora', 'CloudWatch'],
+    challenges: [
+      'Tracing downstream SocketTimeoutException and Aurora connection spikes during live incidents',
+      'Tuning Kubernetes liveness/readiness probes and alert thresholds to cut alert noise',
+    ],
+    outcome: 'Accurate metrics, searchable Loki logs, faster MTTR on production incidents, and reliable Email/Slack alerting.',
+    stack: ['Grafana', 'Prometheus', 'Mimir', 'Loki', 'Tempo', 'Alloy'],
+    architecture: ['EKS Pods & Nodes', 'Grafana Alloy', 'Prometheus / Mimir / Loki / Tempo', 'Grafana', 'Slack / Email Alerts'],
   },
   {
     id: 'jenkins-eks',
-    title: 'Jenkins-on-EKS CI/CD Platform (GrayQuest Production)',
-    status: 'Completed / Ongoing Support',
+    title: 'Jenkins-on-EKS CI/CD Platform & RBAC',
+    status: 'Completed',
     description:
-      'Own and operate the production Jenkins instance running on EKS, including authentication, authorization, and pipeline reliability.',
+      'Operate production Jenkins running on EKS with JCasC, Role-Based Access Control, and Google OIDC SSO.',
     problem:
-      'Needed centralized, role-based access control for Jenkins and a stable production deployment after a stuck Helm release (pending-upgrade state).',
+      'Needed centralized RBAC for Jenkins and recovery from a stuck Helm pending-upgrade release.',
     solution:
-      'Configured RBAC via the Role Strategy plugin and JCasC, resolved a stuck Helm revision through a controlled rollback, and rebuilt Google OIDC SSO for authentication.',
+      'Configured Role Strategy plugin via JCasC, recovered the Helm release cleanly, and rebuilt Google OIDC authentication.',
     services: ['Amazon EKS', 'IAM', 'IRSA'],
     challenges: [
-      'Helm stuck in pending-upgrade state (resolved via rollback)',
-      'PVC and plugin conflicts causing crash-looping',
-      'Reconciling Terraform state drift from mixed helm/terraform operations',
+      'Recovering stuck Helm releases without disrupting running builds',
+      'Reconciling Terraform state drift across Helm and AWS resources',
     ],
-    outcome: 'Restored a stable, access-controlled Jenkins platform used for CI/CD across GrayQuest microservices.',
+    outcome: 'Stable, access-controlled Jenkins platform powering CI/CD across microservices.',
     stack: ['Jenkins', 'JCasC', 'Helm', 'Kubernetes', 'Google OIDC'],
-    architecture: ['Developer', 'GitHub', 'Jenkins (EKS)', 'Docker / Kaniko Build', 'Amazon ECR', 'Helm Deploy', 'EKS Workloads'],
-  },
-  {
-    id: 'gqbeaver-sso',
-    title: 'CloudBeaver SSO on EKS (GQBeaver)',
-    status: 'Completed',
-    description:
-      'Set up Google SSO for CloudBeaver (a web-based database client) running on non-production EKS, fronted by oauth2-proxy.',
-    problem: 'Needed centralized Google authentication in front of an internal database tool without building custom auth.',
-    solution: 'Deployed oauth2-proxy as an authentication layer in front of CloudBeaver, working through five sequential configuration issues to reach a working state.',
-    services: ['Amazon EKS', 'Secrets Manager', 'IAM'],
-    challenges: ['OAuth redirect and cookie configuration', 'ExternalSecret UpdateFailed for admin credentials (tracked separately)'],
-    outcome: 'Working Google SSO in front of CloudBeaver on non-prod EKS.',
-    stack: ['oauth2-proxy', 'Kubernetes', 'Helm', 'External Secrets'],
-    architecture: ['User', 'Google OAuth', 'oauth2-proxy', 'CloudBeaver', 'EKS Non-Prod'],
-  },
-  {
-    id: 'eks-1-34-upgrade',
-    title: 'EKS 1.33 → 1.34 Upgrade Readiness (Non-Prod)',
-    status: 'In Progress',
-    description:
-      'Assessed the GrayQuest non-production EKS cluster for a Kubernetes 1.33 → 1.34 upgrade.',
-    problem: 'Several add-ons were not yet compatible with 1.34: an outdated aws-ebs-csi-driver, Karpenter v1.7.0, and an old external-secrets chart version.',
-    solution: 'Produced exact Terraform diffs across the relevant modules and a recommended apply sequence to upgrade add-ons before the control plane.',
-    services: ['Amazon EKS', 'EBS CSI Driver', 'Karpenter', 'External Secrets Operator'],
-    challenges: ['Add-on version compatibility matrix', 'Sequencing upgrades to avoid downtime'],
-    outcome: 'A validated upgrade plan ready to execute against non-prod ahead of a production upgrade.',
-    stack: ['Terraform', 'Kubernetes', 'Karpenter'],
-    architecture: ['Terraform Plan', 'EBS CSI Update', 'Karpenter Update', 'External Secrets Update', 'Control Plane Upgrade'],
-  },
-  {
-    id: 'monitoring-daemonset',
-    title: 'Grafana Alloy Log Pipeline Fix',
-    status: 'Completed',
-    description:
-      'Reconfigured Grafana Alloy on GrayQuest non-prod EKS from a gateway-only Deployment to a DaemonSet with active pod log scraping.',
-    problem: 'Loki logs were missing the service_name label, making logs hard to filter by service.',
-    solution: 'Switched Alloy to a DaemonSet using loki.source.kubernetes for direct pod log scraping.',
-    services: ['Amazon EKS', 'CloudWatch (comparison baseline)'],
-    challenges: ['DaemonSet resource sizing', 'Correct Kubernetes discovery relabeling'],
-    outcome: 'Logs in Loki now carry correct service_name labels, improving searchability in Grafana.',
-    stack: ['Grafana Alloy', 'Loki', 'Kubernetes'],
-    architecture: ['Pods (per node)', 'Grafana Alloy DaemonSet', 'Loki', 'Grafana Dashboards'],
-  },
-  {
-    id: 'dr-ami-pipeline',
-    title: 'Cross-Region DR AMI Automation',
-    status: 'Completed',
-    description: 'Built a cross-account, cross-region AMI copy pipeline (Mumbai → Hyderabad) for disaster recovery.',
-    problem: 'Needed automated, repeatable AMI replication across regions and accounts without manual copying.',
-    solution: 'Used EventBridge + Lambda + AWS Backup, resolving a KMS kms:ViaService condition bug and correctly extracting AMI IDs from describe_backup_job().',
-    services: ['EventBridge', 'Lambda', 'AWS Backup', 'KMS', 'EC2/AMI'],
-    challenges: ['KMS cross-account key policy conditions', 'Parsing AMI ID out of backup job metadata'],
-    outcome: 'Automated DR AMI replication between regions, removing a manual operational step.',
-    stack: ['Python (Lambda)', 'EventBridge', 'AWS Backup'],
-    architecture: ['AWS Backup (Mumbai)', 'EventBridge Rule', 'Lambda', 'KMS Cross-Account', 'AMI Copy (Hyderabad)'],
+    architecture: ['Developer', 'GitHub', 'Jenkins (EKS)', 'Kaniko Build', 'Amazon ECR', 'EKS Workloads'],
   },
 ]
 
 export const experience = [
   {
-    title: 'Cloud Engineer',
+    title: 'Cloud / DevOps Engineer',
     company: 'Shellkode',
     period: 'Current',
     points: [
-      'Support GrayQuest Finance production and non-production AWS infrastructure, alongside Finneva and SBFC accounts.',
-      'Own EKS/ECS deployments, Terraform-managed infrastructure, and Jenkins CI/CD pipelines across multiple AWS accounts (primarily ap-south-1).',
-      'Lead RBAC and authentication hardening for production Jenkins-on-EKS (Role Strategy plugin, JCasC, Google OIDC).',
-      'Drive ECS → EKS migrations for GrayQuest microservices with a focus on secret management and deployment standardization.',
-      'Investigate and resolve production incidents: CrashLoopBackOff, ExternalSecret sync failures, Ingress/health-check issues, Helm stuck states.',
-      'Assess and plan EKS version upgrades, validating add-on compatibility (EBS CSI, Karpenter, External Secrets) before execution.',
+      'Manage multi-account AWS infrastructure across non-production, UAT, pre-production, and production environments.',
+      'Lead EC2 & ECS to Amazon EKS migrations with standardized Helm charts, ALB Ingress, and External Secrets Operator.',
+      'Transition continuous delivery from Jenkins to ArgoCD GitOps while maintaining Jenkins CI pipelines and cross-account ECR promotion.',
+      'Implement Karpenter Spot instance migrations and perform pod CPU/memory right-sizing using Grafana, Mimir, VPA, and Goldilocks.',
+      'Provision and maintain AWS infrastructure (VPC, EKS, ECR, S3, CloudFront, ACM, RDS, Secrets Manager) via modular Terraform.',
+      'Operate the Grafana observability stack (Alloy, Prometheus, Mimir, Loki, Tempo) with CloudWatch and Datadog APM for incident triage.',
     ],
   },
 ]
 
 export const certifications = [
-  { name: 'AWS Certified', status: 'Held / In Progress' }, // TODO: set exact cert name + status
+  { name: 'AWS Certified', status: 'Held / In Progress' },
   { name: 'CKA (Certified Kubernetes Administrator)', status: 'Planned' },
   { name: 'Terraform Associate', status: 'Planned' },
 ]
 
 export const terminalCommands = {
   whoami: 'santhosh-b',
-  role: 'Cloud Engineer @ Shellkode',
-  skills: ['AWS', 'Kubernetes (EKS)', 'Terraform', 'Jenkins', 'Helm', 'Docker', 'Linux', 'Bash'],
-  focus: ['ECS → EKS Migrations', 'Jenkins RBAC & CI/CD', 'EKS Upgrades', 'Secrets Management'],
+  role: 'Cloud / DevOps Engineer @ Shellkode',
+  skills: ['AWS', 'Kubernetes (EKS)', 'Terraform', 'ArgoCD', 'Jenkins', 'Docker', 'Helm', 'Prometheus', 'Grafana', 'Loki', 'Mimir', 'Tempo'],
+  focus: ['EC2/ECS → EKS Migrations', 'ArgoCD GitOps', 'Karpenter Spot & Right-Sizing', 'LGTM Observability'],
 }
