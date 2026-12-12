@@ -1,34 +1,7 @@
 import { useEffect, useState } from 'react'
-import { motion, useInView, useMotionValue, useTransform, animate } from 'framer-motion'
-import { useRef } from 'react'
+import { motion } from 'framer-motion'
 import CloudBackground from './CloudBackground.jsx'
-import { profile, heroStats } from '../data.js'
-
-function Counter({ value, suffix }) {
-  const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-50px' })
-  const motionVal = useMotionValue(0)
-  const rounded = useTransform(motionVal, (v) => Math.round(v))
-  const [display, setDisplay] = useState(0)
-
-  useEffect(() => {
-    if (inView) {
-      const controls = animate(motionVal, value, { duration: 1.6, ease: 'easeOut' })
-      const unsub = rounded.on('change', (v) => setDisplay(v))
-      return () => {
-        controls.stop()
-        unsub()
-      }
-    }
-  }, [inView, value, motionVal, rounded])
-
-  return (
-    <span ref={ref} className="tabular-nums">
-      {display}
-      {suffix}
-    </span>
-  )
-}
+import { profile } from '../data.js'
 
 function useTyping(words, speed = 80, pause = 1400) {
   const [text, setText] = useState('')
@@ -56,7 +29,7 @@ function useTyping(words, speed = 80, pause = 1400) {
 }
 
 export default function Hero() {
-  const typed = useTyping(['AWS', 'Kubernetes (EKS)', 'Terraform', 'Jenkins CI/CD', 'DevOps'])
+  const typed = useTyping(['AWS', 'Kubernetes (EKS)', 'Terraform', 'ArgoCD GitOps', 'Jenkins CI/CD'])
 
   return (
     <section id="top" className="relative min-h-screen flex items-center pt-16">
@@ -88,7 +61,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-4 text-xl md:text-2xl font-mono text-blue h-8"
         >
-          Cloud Engineer working with{' '}
+          Cloud / DevOps Engineer working with{' '}
           <span className="text-aws">{typed}</span>
           <span className="animate-blink text-aws">|</span>
         </motion.div>
@@ -136,22 +109,6 @@ export default function Hero() {
           >
             LinkedIn
           </a>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.55 }}
-          className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4"
-        >
-          {heroStats.map((s) => (
-            <div key={s.label} className="glass rounded-2xl p-5 glow-hover">
-              <div className="text-3xl font-mono font-bold text-accent">
-                <Counter value={s.value} suffix={s.suffix} />
-              </div>
-              <div className="text-sm text-textsub mt-1">{s.label}</div>
-            </div>
-          ))}
         </motion.div>
       </div>
     </section>
