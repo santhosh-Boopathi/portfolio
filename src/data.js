@@ -14,13 +14,6 @@ export const profile = {
   resumeUrl: '/resume.pdf',
 }
 
-export const heroStats = [
-  { label: 'AWS Accounts Managed', value: 6, suffix: '+' },
-  { label: 'EKS / ECS Services in Production', value: 15, suffix: '+' },
-  { label: 'CI/CD & GitOps Pipelines', value: 20, suffix: '+' },
-  { label: 'Infra Managed as Code', value: 100, suffix: '%' },
-]
-
 export const about = {
   summary:
     "Cloud / DevOps Engineer at Shellkode, managing multi-account AWS infrastructure across non-production, UAT, pre-production, and production environments. My day-to-day spans EC2/ECS-to-EKS migrations, Karpenter Spot optimization, Terraform IaC, Jenkins CI + ArgoCD GitOps CD, and observability with Prometheus, Grafana, Loki, Mimir, Tempo, and Alloy.",
@@ -126,7 +119,7 @@ export const projects = [
   {
     id: 'ecs-eks-migration',
     title: 'EC2 & ECS → Amazon EKS Migration',
-    status: 'Completed / Ongoing',
+    status: 'Completed',
     description:
       'Migrated containerized microservices and VM-based workloads from Amazon ECS and EC2 across multi-account AWS environments into standardized Amazon EKS clusters.',
     problem:
@@ -166,7 +159,7 @@ export const projects = [
   {
     id: 'karpenter-spot-rightsizing',
     title: 'Karpenter Spot Migration & Prod Right-Sizing',
-    status: 'Completed / Ongoing',
+    status: 'Completed',
     description:
       'Migrated non-production and production EKS workloads onto AWS Spot instances using Karpenter and right-sized pod CPU/memory using Grafana and Mimir metrics.',
     problem:
@@ -205,7 +198,7 @@ export const projects = [
   {
     id: 'lgtm-observability',
     title: 'Grafana LGTM Stack & Production Incident Triage',
-    status: 'Completed / Ongoing',
+    status: 'Completed',
     description:
       'Operated full-stack observability using Grafana Alloy, Prometheus, Mimir, Loki, and Tempo alongside CloudWatch and Datadog APM.',
     problem:
@@ -259,14 +252,6 @@ export const experience = [
 ]
 
 export const certifications = [
-  { name: 'AWS Certified', status: 'Held / In Progress' },
+  { name: 'AWS Certified', status: 'In Progress' },
   { name: 'CKA (Certified Kubernetes Administrator)', status: 'Planned' },
-  { name: 'Terraform Associate', status: 'Planned' },
 ]
-
-export const terminalCommands = {
-  whoami: 'santhosh-b',
-  role: 'Cloud / DevOps Engineer @ Shellkode',
-  skills: ['AWS', 'Kubernetes (EKS)', 'Terraform', 'ArgoCD', 'Jenkins', 'Docker', 'Helm', 'Prometheus', 'Grafana', 'Loki', 'Mimir', 'Tempo'],
-  focus: ['EC2/ECS → EKS Migrations', 'ArgoCD GitOps', 'Karpenter Spot & Right-Sizing', 'LGTM Observability'],
-}
