@@ -11,7 +11,7 @@ export const profile = {
   email: 'b.santhosh2682002@gmail.com',
   github: 'https://github.com/santhosh-Boopathi',
   linkedin: 'https://www.linkedin.com/in/santhosh-boopathi/',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/portfolio/resume.pdf',
 }
 
 export const about = {
